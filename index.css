@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@config "./tailwind.config.js";
+
+:root {
+  color-scheme: light dark;
+}
+
+/* Optional: Keep these for layout stability */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #080d17;
+}
