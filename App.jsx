@@ -17,7 +17,7 @@ import { jsPDF } from 'jspdf';
 import PptxGenJS from 'pptxgenjs';
 
 // --- Configuration & Constants ---
-const apiKey = "AIzaSyDeBaH_inj1SDDR3hDDQitGOo_lci3Kh9k"; // API Key Credentials
+const apiKey = "AIzaSyDeBaH_*****************"; // API Key Credentials
 
 const CHART_TYPES = [
   { id: 'Bar', icon: <BarChart2 size={14}/>, desc: 'Compare categories' },
